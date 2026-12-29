@@ -19,3 +19,5 @@ I turn complex financial and operational data into clear, actionable insight: au
 ## 📫 Connect
 - LinkedIn: https://www.linkedin.com/in/mohammed-tarig-eldesogi
 - Email: Mohammedtarig820@gmail.com
+
+- Resume: [English](Mohammed-Tarig-Eldesogi-Data-Analyst-CV-English.pdf) | [العربية](Mohammed-Tarig-Eldesogi-Data-Analyst-CV-Arabic.pdf)
